@@ -18,7 +18,7 @@ The goal of this project is to make PCAS applications easy to write. This easine
 
 # News #
   * 06/06/2016 - 0.6.0 release
-    * Added support of request type DBR_CLASS_NAME in casPV base class. It is not overloaded in :class:`SimplePV`. The default implementation returns an empty string.
+    * Added support of request type `DBR_CLASS_NAME` in `casPV` base class. It is not overloaded in `SimplePV`. The default implementation returns an empty string.
     * Warns and truncates if enums type PV has more than 16 states or any state string length > 25. ([Issue #18](/paulscherrerinstitute/pcaspy/issues/18))
     * Fixed that PV of char type cannot be set to empty string. ([Issue #14](/paulscherrerinstitute/pcaspy/issues/14))
     * Fixed that DBE_ALARM event was not posted. ([Issue #13](/paulscherrerinstitute/pcaspy/issues/13))
