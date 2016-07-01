@@ -17,6 +17,12 @@ The goal of this project is to make PCAS applications easy to write. This easine
   * Access security control
 
 # News #
+
+  * 01/07/2016 - 0.6.1 release
+    * Fixed that PV graphics/control meta properties are not posted. See https://bugs.launchpad.net/epics-base/+bug/1510955 for the failure.
+    * Added support of EPICS 3.15
+    * Added :meth:`Driver.setParamInfo` to set PV graphics/control meta properties, e.g. limits, units, precision.
+
   * 06/06/2016 - 0.6.0 release
     * Added support of request type `DBR_CLASS_NAME` in `casPV` base class. It is not overloaded in `SimplePV`. The default implementation returns an empty string.
     * Warns and truncates if enums type PV has more than 16 states or any state string length > 25. ([Issue #18](/paulscherrerinstitute/pcaspy/issues/18))
