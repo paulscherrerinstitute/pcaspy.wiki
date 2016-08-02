@@ -17,6 +17,9 @@ The goal of this project is to make PCAS applications easy to write. This easine
   * Access security control
 
 # News #
+  * 02/08/2016 - 0.6.2 release
+    * Fixed that the alarm/severity of string type PVs remain UDF/INVALID. (Issue #23)
+    * Fixed that the monitor event of string type PVs are wrongly posted as double. (Issue #24)
 
   * 01/07/2016 - 0.6.1 release
     * Fixed that PV graphics/control meta properties are not posted. See https://bugs.launchpad.net/epics-base/+bug/1510955 for the failure.
