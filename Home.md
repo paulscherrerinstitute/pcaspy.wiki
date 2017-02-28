@@ -17,6 +17,14 @@ The goal of this project is to make PCAS applications easy to write. This easine
   * Access security control
 
 # News #
+  * 28/02/2017 - 0.6.3 release
+    * Fixed that string type is wrongly converted to number. (Issue #24)
+    * Fixed that gdd.put crashes when input is string but primitiveType is other that Int8 or Uint8. (Issue #26)
+    * Added support of numpy array in gdd.put (Issue #28)
+    * Changed Python 3 support from 2to3 conversion to direct compatible source code. (Issue #30)
+    * Binary packages on PyPI is built with EPICS base 3.14.12.6. (Issue #25 and #29)
+    * Continuous integration/deployment configured at Travis and AppVeyor.
+
   * 02/08/2016 - 0.6.2 release
     * Fixed that the alarm/severity of string type PVs remain UDF/INVALID. (Issue #23)
     * Fixed that the monitor event of string type PVs are wrongly posted as double. (Issue #24)
