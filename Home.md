@@ -17,6 +17,9 @@ The goal of this project is to make PCAS applications easy to write. This easine
   * Access security control
 
 # News #
+  * 09/05/2017 - 0.6.5 release
+    * Rebuilt PyPI/Anaconda packages to fix the wrong number of elements transfer when ``ca_array_get_backack`` requests with ``0`` count. (Issue #43)
+
   * 26/04/2017 - 0.6.4 release
     * Fixed the crash on Windows when epics base libraries are compiled using different visual studio version than python. (Issue #41)
     * Fixed the sphinx docs build. (Issue #37)
