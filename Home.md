@@ -18,10 +18,10 @@ The goal of this project is to make PCAS applications easy to write. This easine
 
 # News #
   * 21/09/2017 - 0.7.0 release
-    * Changed :meth:`gdd.get` to return empty string if char(int8/uin8) type scalar is 0. It used to return ``'\x00'``, this confuses the check for a empty string.
+    * Changed ``gdd.get`` to return empty string if char(int8/uin8) type scalar is 0. It used to return ``'\x00'``, this confuses the check for a empty string.
     * Fixed numpy array checking. (Issue #44)
     * Added adel/mdel fields in PV configuration in analog to EPICS IOC records. (Issue #46)
-    * Added :meth:`Driver.getParamInfo` to retrieve the current PV configuration. (PR #45)
+    * Added ``Driver.getParamInfo`` to retrieve the current PV configuration. (PR #45)
 
   * 09/05/2017 - 0.6.5 release
     * Rebuilt PyPI/Anaconda packages to fix the wrong number of elements transfer when ``ca_array_get_backack`` requests with ``0`` count. This requires a patch to EPICS base. (Issue #43)
