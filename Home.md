@@ -17,6 +17,12 @@ The goal of this project is to make PCAS applications easy to write. This easine
   * Access security control
 
 # News #
+  * 12/01/2018 - 0.7.1 release
+    * Fixed spurious value update after startup. (Issue #50)
+    * Mitigated the race condition in ``Driver.updatePV``. It could cause one event to fire twice in rare cases. This is not a total fix but good enough. (PR #49)
+    * Changed ``SimplePV.writeValue`` to post the update event only on the this specific PV. (Issue #48)                                                          
+    * Changed ``Driver.setParamInfo`` and ``Driver.setParamEnums`` not to call ``Driver.updatePVs``, and leave that to the user.                 
+
   * 21/09/2017 - 0.7.0 release
     * Changed ``gdd.get`` to return empty string if char(int8/uin8) type scalar is 0. It used to return ``'\x00'``, this confuses the check for a empty string.
     * Fixed numpy array checking. (Issue #44)
