@@ -24,7 +24,7 @@ The goal of this project is to make PCAS applications easy to write. This easine
     * Changed ``Driver.setParamInfo`` and ``Driver.setParamEnums`` not to call ``Driver.updatePVs``, and leave that to the user.                 
 
   * 21/09/2017 - 0.7.0 release
-    * Changed ``gdd.get`` to return empty string if char(int8/uin8) type scalar is 0. It used to return ``'\x00'``, this confuses the check for a empty string.
+    * Changed ``gdd.get`` to return empty string if char(int8/uin8) type scalar is 0. It used to return ``'\x00'``, this confuses the check for an empty string.
     * Fixed numpy array checking. (Issue #44)
     * Added adel/mdel fields in PV configuration in analog to EPICS IOC records. (Issue #46)
     * Added ``Driver.getParamInfo`` to retrieve the current PV configuration. (PR #45)
